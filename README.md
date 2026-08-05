@@ -153,6 +153,20 @@ MERN Stack Web Developer with experience in building responsive web applications
 - **Training** — Complete Web Development, Programming Hero
 
 ---
+## Certifications
+
+- **Complete Web Development (Full-Stack)** — Programming Hero, 2022  
+  [View Certificate](https://drive.google.com/file/d/14cBNCsCSbrien0-ZlqscMz3kXrArj9Go/view)
+
+- **Letter of Recommendation** — Programming Hero, 2022  
+  [View Certificate](https://drive.google.com/file/d/19Xxy5i6AVG9U1ZUTC_Wc4Mn6v9TwLlUe/view)
+
+- **Responsive Web Design** — freeCodeCamp, 2021  
+  [View Certificate](https://www.freecodecamp.org/certification/anikdebnath/responsive-web-design)
+
+- **AWS Academy Graduate – Cloud Foundations** — AWS Academy, 2023  
+  **Credential:** https://www.credly.com/go/achpdTuA
+---
 
 ## Highlights
 
