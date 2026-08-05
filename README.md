@@ -2,9 +2,8 @@
 
 <div align="center">
 
-# Anik Deb Nath
-
-### React | Next.js | Node.js | Electron.js | MERN Stack | Software Developer
+# Anik Deb Nath 
+#### React | Next.js | Node.js | Electron.js | MERN Stack Developer
 
 <p align="center">
   <a href="mailto:anikdevnath03112000@gmail.com">
@@ -33,6 +32,7 @@
   </a>
 </p>
 
+💼 Open to Software Developer opportunities
 
 </div>
 
@@ -116,7 +116,7 @@ challenging role to lead projects and drive end-to-end product delivery.
 - Utilized React, TypeScript, Redux, Node.js, and MongoDB.
 - Integrated AamarPay for transactions and included admin room/slot management, booking approvals, and user booking history.
 
-### FoodMart - Multivendor Ecommerce
+### FoodMart — Multi Vendor Ecommerce
 **URL:** [food-mart-web.vercel.app](https://food-mart-web.vercel.app/)
 - Built with Next.js, Firebase, MongoDB, Tailwind, and Node.js.
 - Users can share experiences by posting a blog.
@@ -129,24 +129,6 @@ challenging role to lead projects and drive end-to-end product delivery.
 - Includes a customized admin panel for add, remove, create, and secure user pages.
 
 ---
-
-## Writing
-
-- [Windows WSL + Next.js Development Setup: Zero to Professional Environment](https://medium.com/@anikdevnath03112000/windows-wsl-next-js-development-setup-zero-to-professional-environment-3e4d1e047b0f)
-- [Create a Responsive Navbar using Tailwind CSS and Next.js](https://medium.com/@anikdevnath03112000/create-a-responsive-navbar-using-tailwind-css-and-next-js-28cd21f3ef32)
-
----
-
-## Portfolio
-
-- [Photography Portfolio](https://aniknath-visual-story.vercel.app/)
-- [Another GitHub Profile](https://github.com/anik-deb)
-- [LinkedIn Profile](https://www.linkedin.com/in/anikdebnath/)
-- [Stack Overflow](https://stackoverflow.com/users/16790104/anik-deb-nath)
-- [Twitter](https://twitter.com/aniknathdev)
-
----
-
 ## Education
 
 - **B.Sc. in Computer Science** — Premier University
@@ -170,31 +152,50 @@ challenging role to lead projects and drive end-to-end product delivery.
   **Credential:** https://www.credly.com/go/achpdTuA
 ---
 
+## Writing
+
+- [Windows WSL + Next.js Development Setup: Zero to Professional Environment](https://medium.com/@anikdevnath03112000/windows-wsl-next-js-development-setup-zero-to-professional-environment-3e4d1e047b0f)
+- [Create a Responsive Navbar using Tailwind CSS and Next.js](https://medium.com/@anikdevnath03112000/create-a-responsive-navbar-using-tailwind-css-and-next-js-28cd21f3ef32)
+
+---
+
+## Portfolio
+
+- [Photography Portfolio](https://aniknath-visual-story.vercel.app/)
+- [Another GitHub Profile](https://github.com/anik-deb)
+- [LinkedIn Profile](https://www.linkedin.com/in/anikdebnath/)
+- [Stack Overflow](https://stackoverflow.com/users/16790104/anik-deb-nath)
+- [Twitter](https://twitter.com/aniknathdev)
+
+---
+
 ## Highlights
 
-- Strong experience in React, Next.js, Node.js, and Electron.js.
-- Hands-on work with MongoDB, PostgreSQL, Prisma, Firebase, and REST APIs.
-- Experience in responsive UI, scalable architectures, and production workflows.
-- Recognized for collaboration and contribution in project-based work.
+- 2+ years of professional software development experience
+- Built production applications using React, Next.js and Node.js
+- Experienced with SQL & NoSQL databases
+- Designed REST APIs and payment integrations
+- Developed desktop software with Electron.js
+- Worked in Agile teams with CI/CD workflows
 
 ---
 
 ## GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=anik-nath&show_icons=true&theme=default" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Anik-nath&show_icons=true&theme=default" alt="GitHub Stats" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anik-nath&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-nath&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=anik-nath&row=2&column=3" alt="GitHub Trophy" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Anik-nath&row=2&column=3" alt="GitHub Trophy" />
 </p>
 
 <p align="left">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fanik-nath&count_bg=%2379C83D&title_bg=%23555555&icon=github.svg&icon_color=%23FFFFFF&title=Profile+Views&edge_flat=false" alt="Profile Hits" />
+  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAnik-nath&count_bg=%2379C83D&title_bg=%23555555&icon=github.svg&icon_color=%23FFFFFF&title=Profile+Views&edge_flat=false" alt="Profile Hits" />
 </p>
 
 ---
