@@ -4,7 +4,7 @@
 
 # Anik Deb Nath
 
-### MERN Stack Web Developer | React.js | Next.js | Node.js | Electron.js
+### React | Next.js | Node.js | Electron.js | MERN Stack | Software Developer
 
 <p align="center">
   <a href="mailto:anikdevnath03112000@gmail.com">
@@ -86,21 +86,23 @@ MERN Stack Web Developer with experience in building responsive web applications
 
 ## Experience
 
-### Web Developer — XPONENT Info System
-**01 Nov, 2024 – Continuing | Chattogram**  
-**Area of Expertise:** Git and GitHub, MongoDB, Next.js, PostgreSQL, React.js, Tailwind CSS
+### Web Developer — XPONENT Info System (Pvt.) Ltd.
+**Nov, 2024 – Apr, 2026 | Chattogram (On-site)**  
+**Area of Expertise:** Next.js, React.js, Node.js, Electron.js, PostgreSQL, MongoDB, Prisma ORM, React Query, Git, GitHub, Tailwind CSS
 
-- Developed and optimized responsive web applications using Next.js, React.js, and Node.js to ensure seamless user experience.
-- Developed Hotel Management desktop software using Electron.js and PostgreSQL, and built Prayogik LMS platform using Next.js, Prisma, and MongoDB.
-- Designed, built, and integrated RESTful APIs for efficient frontend-backend communication.
+- Developed and maintained responsive web applications using Next.js, React.js, and Node.js, including a desktop application built with Electron.js and full CRUD landing pages/admin panel modules for a high-traffic LMS platform.
+- Designed and integrated RESTful APIs and Next.js Server Actions, including payment gateway and SMS gateway functionality, enabling seamless frontend-backend communication.
+- Managed PostgreSQL and MongoDB databases using pgAdmin and Prisma ORM for efficient, scalable data handling.
+- Applied SSG, SSR, and ISR rendering strategies with React Query for data fetching and Webpack bundle analysis to optimize application performance.
+- Deployed applications through CI/CD pipelines with security best practices, independently maintained a production website for one month, collaborated across teams using Git, and leveraged AI-assisted development tools including Antigravity, Codex, and Claude.
 
-### Frontend Developer — HELLOCODERSBD
-**05 Aug, 2024 – 30 Oct, 2024 | Remote**  
-**Area of Expertise:** React, Node.js, MongoDB, Mongoose, JavaScript, GitHub, Git
+### Frontend Developer — HelloCodersBD
+**Aug, 2024 – Oct, 2024 | Remote**  
+**Area of Expertise:** React.js, JavaScript, Node.js, MongoDB, Mongoose, Git, GitHub
 
-- Designed and launched 2 websites — Organic Food and a CV Maker — focusing on modern UI and responsiveness.
-- Collaborated with design and backend teams to ensure optimized performance, timely delivery, and high-quality results.
-- Participated in daily scrum meetings, project planning, and ensured successful on-time delivery of client solutions.
+- Designed and launched two production websites—an Organic Food platform and a CV Maker—focusing on modern UI, responsive design, and user experience.
+- Collaborated with design and backend teams to deliver optimized, high-quality web applications within project deadlines.
+- Participated in daily Scrum meetings within an Agile workflow, contributing to project planning, team collaboration, and successful client delivery.
 
 ---
 
