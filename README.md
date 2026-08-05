@@ -25,7 +25,7 @@
   </a>
   &nbsp;|&nbsp;
   <a href="https://aniknath-visual-story.vercel.app/" target="_blank">
-    📸 Photography
+    📸 My Lens
   </a>
   &nbsp;|&nbsp;
   <a href="https://medium.com/@anikdevnath03112000" target="_blank">
@@ -40,7 +40,9 @@
 
 ## Overview
 
-MERN Stack Web Developer with experience in building responsive web applications and desktop software using React.js, Next.js, Node.js, and Electron.js. I focus on scalable architecture, clean UI, and production-ready development workflows. I’m currently learning Mongoose and strengthening my backend development skills.
+Full Stack Developer with 2+ years of experience building responsive, production-grade web apps using React.js, Next.js, and Node.js.
+Proven track record designing RESTful APIs, managing SQL/NoSQL databases, and deploying secure, CI/CD-driven applications. Seeking a
+challenging role to lead projects and drive end-to-end product delivery.
 
 ---
 
@@ -200,4 +202,4 @@ MERN Stack Web Developer with experience in building responsive web applications
 ## Contact
 
 - Email: [anikdevnath03112000@gmail.com](mailto:anikdevnath03112000@gmail.com)
-- Location: Chattogram, Bangladesh
+- Location: Chattogram, Bangladesh 🇧🇩
