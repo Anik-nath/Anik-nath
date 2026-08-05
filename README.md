@@ -203,3 +203,7 @@ challenging role to lead projects and drive end-to-end product delivery.
 
 - Email: [anikdevnath03112000@gmail.com](mailto:anikdevnath03112000@gmail.com)
 - Location: Chattogram, Bangladesh 🇧🇩
+
+---
+
+<sub>Last updated: 05 August 2026</sub>
