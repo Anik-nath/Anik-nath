@@ -97,7 +97,8 @@ challenging role to lead projects and drive end-to-end product delivery.
 - Managed PostgreSQL and MongoDB databases using pgAdmin and Prisma ORM for efficient, scalable data handling.
 - Applied SSG, SSR, and ISR rendering strategies with React Query for data fetching and Webpack bundle analysis to optimize application performance.
 - Deployed applications through CI/CD pipelines with security best practices, independently maintained a production website for one month, collaborated across teams using Git, and leveraged AI-assisted development tools including Antigravity, Codex, and Claude.
-
+- https://github.com/Anik-Deb
+  
 ### Frontend Developer — HelloCodersBD
 **Aug, 2024 – Oct, 2024 | Remote**  
 **Area of Expertise:** React.js, JavaScript, Node.js, MongoDB, Mongoose, Git, GitHub
